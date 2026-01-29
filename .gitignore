@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+instant_connect.db
+instant_connect.db-shm
+instant_connect.db-wal
+.env
+.vscode/
